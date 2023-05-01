@@ -2,6 +2,7 @@
 
 * Split search/replace arrays further for test/non-test versions
 * Pseudo-elements make use of double colons but, for compatibility, single colons work too - therefore, I reduce them down where I can
+* `background: none;` and `background: transparent;` can both be replaced by the shorter `background: 0 0;`, which means the same thing
 
 # Version 0.1.0 - Initial release
 

@@ -1,4 +1,9 @@
-# Version 0.1 - Initial release
+# Version 0.1.1
+
+* Split search/replace arrays further for test/non-test versions
+* Pseudo-elements make use of double colons but, for compatibility, single colons work too - therefore, I reduce them down where I can
+
+# Version 0.1.0 - Initial release
 
 * Removed arrays to their own, separate file, as they were taking far too much space in the main file
 * Added an optional parameter option for calling the main script

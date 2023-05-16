@@ -1,3 +1,7 @@
+# Version 0.1.2
+
+* Renamed the script file name and function to `cssquish`
+
 # Version 0.1.1
 
 * Split search/replace arrays further for test/non-test versions
